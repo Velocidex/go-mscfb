@@ -1,4 +1,4 @@
-all: generate
+all:
 	go build -o goole bin/*.go
 
 
@@ -8,7 +8,7 @@ windows:
 	    -o goole.exe ./bin/*.go
 
 generate:
-	cd parser/ && binparsegen conversion.spec.yaml > ole_gen.go
+	cd parser/ && binparsegen conversion.spec.yaml | gofmt > ole_gen.go
 
 
 test:
