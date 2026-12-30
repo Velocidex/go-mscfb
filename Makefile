@@ -1,4 +1,4 @@
-all: generate
+all:
 	go build -o goole bin/*.go
 
 
